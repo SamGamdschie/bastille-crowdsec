@@ -4,3 +4,13 @@ It's designed to run with a bouncer for PF on the host system. Any process in an
 
 The master service ensures that all different services send their data to the Crowdsec API, so that a consistent decision can be made.
 See Crwodsec Documentation at https://doc.crowdsec.net/u/user_guides/multiserver_setup for details.
+
+## Useful Commands
+cscli lapi register --machine MyMachineName --url <lapi_url>
+
+cscli lapi register --machine MyMachineName --url <lapi_url> --token long_token_that_is_at_least_32_characters_long
+
+cscli machines validate MyMachineName
+cscli machines list
+
+cscli lapi status

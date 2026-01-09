@@ -1,4 +1,4 @@
-ARG mailip=10.0.0.10
+#ARG mailip=10.0.0.10
 
 PKG crowdsec htop
 
