@@ -14,3 +14,13 @@ cscli machines validate MyMachineName
 cscli machines list
 
 cscli lapi status
+
+## Local Overrids
+Configuration files that support .yaml.local:
+
+config.yaml
+local_api_credentials.yaml
+simulation.yaml
+bouncers/crowdsec-firewall-bouncer.yaml
+bouncers/crowdsec-custom-bouncer.yaml
+bouncers/crowdsec-blocklist-mirror.yaml

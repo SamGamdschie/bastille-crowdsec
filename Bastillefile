@@ -1,6 +1,6 @@
 #ARG mailip=10.0.0.10
 
-PKG crowdsec htop
+PKG crowdsec htop mariadb1011-client
 
 CMD mkdir -p /www/certificates
 CMD mkdir -p /usr/local/etc/git_config/crowdsec
@@ -9,8 +9,8 @@ MOUNT /werzel/certificates www/certificates nullfs ro 0 0
 MOUNT /werzel/server_config/crowdsec usr/local/etc/git_config/crowdsec nullfs ro 0 0
 
 # Link Configurations (and copy config.php for update reasons)
-CMD rm -rf /usr/local/etc/crowdsec/config.yaml
-CMD ln -s /usr/local/etc/git_config/crowdsec/config-master.yaml /usr/local/etc/crowdsec/config.yaml
+#CMD rm -rf /usr/local/etc/crowdsec/config.yaml.local ##not necessary => local
+CMD ln -s /usr/local/etc/git_config/crowdsec/config.yaml.local /usr/local/etc/crowdsec/config.yaml.local
 
 # Create additional Dirs for TMP / Session
 #CMD mkdir -p /www/vhosts
