@@ -19,3 +19,4 @@ CMD ln -s /usr/local/etc/git_config/crowdsec/config.yaml.local /usr/local/etc/cr
 SYSRC crowdsec_enable=YES
 
 SERVICE crowdsec start
+SERVICE crowdsec reload
