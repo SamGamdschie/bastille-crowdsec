@@ -3,7 +3,7 @@ This BastilleBSD Template installs  Crowdsec (Local API) as Decision Database / 
 It's designed to run with a bouncer for PF on the host system. Any process in any jail can use this service to protect itself against malicious traffic.
 
 The master service ensures that all different services send their data to the Crowdsec API, so that a consistent decision can be made.
-See Crowdsec Documentation at https://doc.crowdsec.net/u/user_guides/multiserver_setup for details.
+See Crowdsec Documentation at https://doc.crowdsec.net/u/user_guides/multiserver_setup or https://www.crowdsec.net/blog/multi-server-setup for details.
 
 The Crowdsec Jail requires a database to store its data: This template uses MariaDB as the database. 
 Also, the Crowdsec installation exposes its service on port 8080, and activates auto-registration.
