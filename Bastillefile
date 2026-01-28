@@ -19,4 +19,4 @@ CMD ln -s /usr/local/etc/git_config/crowdsec/config.lapi.yaml.local /usr/local/e
 SYSRC crowdsec_enable=YES
 
 SERVICE crowdsec start
-SERVICE crowdsec reload
+SERVICE crowdsec restart
